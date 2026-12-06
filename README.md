@@ -20,7 +20,7 @@ Prototipo funcional desarrollado para la gestión integral de una cafetería mod
    - Consulta, filtrado por categoría/stock bajo, reposición rápida y registro de nuevos productos.
    - **Automatización real**: tras cada venta o ajuste de stock se evalúa el inventario, se generan alertas (`BAJO` / `CRÍTICO`), se resuelven alertas previas al reponer y se genera un reporte de reposición descargable (`.md` y `.csv`).
 4. **Asistente IA y Reposición Inteligente (`🤖 Asistente IA y Reposición`)**:
-   - Integración mediante el **SDK oficial de `openai`** apuntando a **Groq** (`OPENAI_BASE_URL=https://api.groq.com/openai/v1`, modelo `llama-3.3-70b-versatile`) como proveedor principal, gratuito para este prototipo académico. OpenAI queda disponible como alternativa configurable solo con variables de entorno.
+   - Integración mediante el **SDK oficial de `openai`** apuntando a **Groq** (`OPENAI_BASE_URL=https://api.groq.com/openai/v1`, modelo `openai/gpt-oss-120b`) como proveedor principal, gratuito para este prototipo académico. OpenAI queda disponible como alternativa configurable solo con variables de entorno.
    - La barra lateral muestra el proveedor y modelo de IA activos (detectados automáticamente), sin mostrar nunca la clave.
    - Prompt Engineering con inyección de contexto real de SQLite, diferenciando resultados observados de recomendaciones y evitando datos inventados.
    - **Sistema Inteligente de Reposición (Innovación)**: combina rotación histórica de ventas, stock actual, stock mínimo y análisis de IA para priorizar qué productos reponer.
@@ -88,7 +88,7 @@ Copy-Item .env.example .env
 Contenido de `.env` (proveedor principal: **Groq**, gratuito y compatible con el SDK de OpenAI):
 ```env
 OPENAI_API_KEY=gsk_tu_api_key_gratis_de_groq
-OPENAI_MODEL=llama-3.3-70b-versatile
+OPENAI_MODEL=openai/gpt-oss-120b
 OPENAI_BASE_URL=https://api.groq.com/openai/v1
 DB_PATH=data/luna_cafe.db
 ```
@@ -176,7 +176,7 @@ La aplicación se despliega en [Render](https://render.com) usando el `Dockerfil
 2. En el Dashboard, ir a **New > Blueprint** y conectar el repositorio de este proyecto (Render detecta automáticamente `render.yaml`).
 3. Al crear el servicio, Render pedirá los valores de las variables marcadas como `sync: false`. Configurar el proveedor de IA **Groq** (principal en esta entrega):
    - `OPENAI_API_KEY` = `gsk_tu_api_key_gratis_de_groq`
-   - `OPENAI_MODEL` = `llama-3.3-70b-versatile`
+   - `OPENAI_MODEL` = `openai/gpt-oss-120b`
    - `OPENAI_BASE_URL` = `https://api.groq.com/openai/v1`
    - (Alternativa: usar una clave y modelo de OpenAI oficial, dejando `OPENAI_BASE_URL` vacío).
 4. Render construye la imagen con el `Dockerfile`, expone el servicio en `$PORT` y verifica el *health check* en `/_stcore/health`.

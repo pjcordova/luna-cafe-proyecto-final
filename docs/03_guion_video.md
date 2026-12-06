@@ -45,7 +45,7 @@
   2. Mostrar la respuesta estructurada en *Resultados (datos reales)* y *Recomendaciones*, y abrir brevemente el desplegable *"Ver datos reales de SQLite enviados al modelo"*.
   3. Cambiar a la pestaña *"Reposición Inteligente (Innovación)"* y generar la recomendación priorizada.
 - **Narración:**
-  > "Nuestro asistente usa el SDK oficial de OpenAI apuntando a Groq con el modelo Llama 3.3 70B, una capa gratuita ideal para un prototipo académico; cambiar a OpenAI solo requiere variables de entorno, sin tocar el código. Inyectamos en el prompt el contexto real de SQLite para que la IA no invente cifras y separe los datos observados de las recomendaciones. En Reposición Inteligente combinamos historial de ventas, stock actual y stock mínimo para priorizar compras. Si se agota el límite de uso del proveedor, el sistema lo informa con un mensaje claro, sin afectar los módulos operativos."
+  > "Nuestro asistente usa el SDK oficial de OpenAI apuntando a Groq con el modelo abierto GPT-OSS de 120B parámetros, una capa gratuita ideal para un prototipo académico; cambiar a OpenAI solo requiere variables de entorno, sin tocar el código. Inyectamos en el prompt el contexto real de SQLite para que la IA no invente cifras y separe los datos observados de las recomendaciones. En Reposición Inteligente combinamos historial de ventas, stock actual y stock mínimo para priorizar compras. Si se agota el límite de uso del proveedor, el sistema lo informa con un mensaje claro, sin afectar los módulos operativos."
 
 ## Escena 6: Calidad, Docker, CI/CD y Despliegue en Render (3:45 – 4:40)
 - **Narrador:** Integrante 1

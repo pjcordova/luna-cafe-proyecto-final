@@ -275,7 +275,7 @@ function bulletList(slide, items, opts) {
   });
   const rows = [
     [{ text: "Criterio", options: { bold: true, color: WHITE, fill: { color: NAVY } } },
-     { text: "Groq (llama-3.3-70b-versatile)", options: { bold: true, color: NAVY, fill: { color: GOLD } } },
+     { text: "Groq (openai/gpt-oss-120b)", options: { bold: true, color: NAVY, fill: { color: GOLD } } },
      { text: "OpenAI (gpt-4o-mini)", options: { bold: true, color: WHITE, fill: { color: INK } } }],
     ["Costo para el prototipo", "Gratuito (capa de desarrollo)", "De pago (requiere saldo/tarjeta)"],
     ["Compatibilidad con el SDK openai", "Total, vía OPENAI_BASE_URL", "Nativa"],

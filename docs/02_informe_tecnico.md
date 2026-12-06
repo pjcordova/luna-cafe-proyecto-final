@@ -46,19 +46,19 @@ Desarrollar un prototipo web funcional para Luna Café que integre la gestión d
 
 ### Uso de Groq mediante la API compatible con OpenAI
 
-Esta entrega usa **Groq** (`https://api.groq.com/openai/v1`, modelo `llama-3.3-70b-versatile`) como proveedor de IA generativa principal. La integración se realiza con el **mismo SDK oficial `openai`**, el **mismo formato de llamada** (`client.chat.completions.create(...)`) y el **mismo diseño de prompts** (`SYSTEM_PROMPT` / `RESTOCK_SYSTEM_PROMPT` en `src/ai_assistant.py`) que se usarían con OpenAI: el único cambio es el valor de `OPENAI_BASE_URL`. Esto permite:
+Esta entrega usa **Groq** (`https://api.groq.com/openai/v1`, modelo `openai/gpt-oss-120b`) como proveedor de IA generativa principal. La integración se realiza con el **mismo SDK oficial `openai`**, el **mismo formato de llamada** (`client.chat.completions.create(...)`) y el **mismo diseño de prompts** (`SYSTEM_PROMPT` / `RESTOCK_SYSTEM_PROMPT` en `src/ai_assistant.py`) que se usarían con OpenAI: el único cambio es el valor de `OPENAI_BASE_URL`. Esto permite:
 - Ejecutar el prototipo académico **sin costo**, evitando depender de una tarjeta de crédito o cuota de pago para la sustentación y las pruebas.
 - Mantener el código 100 % reutilizable: cambiar a OpenAI oficial (o a otro proveedor compatible, como Ollama local) solo requiere ajustar variables de entorno, sin tocar una sola línea de `src/ai_assistant.py`.
 - Conservar la misma calidad de ingeniería de prompts (separación estricta entre datos reales y recomendaciones, prohibición de cifras inventadas).
 
 **Tabla comparativa (orientativa, según documentación pública de cada proveedor):**
 
-| Criterio | OpenAI (`gpt-4o-mini`) | Groq (`llama-3.3-70b-versatile`) |
+| Criterio | OpenAI (`gpt-4o-mini`) | Groq (`openai/gpt-oss-120b`) |
 |---|---|---|
 | Costo para este prototipo | De pago (requiere saldo/tarjeta) | Gratuito (capa gratuita para desarrollo) |
 | Compatibilidad con el SDK `openai` | Nativa (proveedor original) | Total, vía `OPENAI_BASE_URL` compatible |
 | Latencia típica percibida | Estándar, variable según carga | Muy baja (motor de inferencia LPU optimizado para velocidad) |
-| Calidad de respuesta para el caso de uso | Alta | Alta (modelo de 70B parámetros, suficiente para el análisis administrativo propuesto) |
+| Calidad de respuesta para el caso de uso | Alta | Alta (modelo abierto de 120B parámetros, suficiente para el análisis administrativo propuesto) |
 | Recomendado para | Producción con presupuesto asignado | Prototipos académicos, demos y entornos sin costo |
 
 > Nota: esta tabla resume criterios generales de cada proveedor y no corresponde a una medición propia de benchmarking; se presenta como referencia orientativa para justificar la decisión de arquitectura.
@@ -205,7 +205,7 @@ Ejecución real mediante `pytest -v` sobre bases de datos SQLite temporales aisl
 
 ## 10. Capturas de Pantalla y Evidencias
 
-> Capturas tomadas sobre la aplicación en ejecución (`streamlit run app.py`), sin una clave de API real configurada. Antes de la sustentación final, **reemplazar las capturas 7 y 8** (Asistente IA) por respuestas reales obtenidas con una API Key de Groq válida; el resto de las capturas no requiere cambios.
+> Capturas tomadas sobre la aplicación en ejecución (`streamlit run app.py`). Las capturas 7 y 8 (Asistente IA) muestran respuestas reales obtenidas con una API Key de Groq válida, usando el modelo `openai/gpt-oss-120b`.
 
 1. **Dashboard administrativo** — KPIs, alertas activas, tendencia de ventas e inventario.
    ![Dashboard](capturas/01_dashboard.jpg)
@@ -219,9 +219,9 @@ Ejecución real mediante `pytest -v` sobre bases de datos SQLite temporales aisl
    ![Alertas de inventario](capturas/05_inventario_alertas.jpg)
 6. **Inventario y Automatización — reporte de reposición** generado automáticamente.
    ![Reporte de reposición](capturas/06_reporte_reposicion.jpg)
-7. **Asistente IA — pestaña de consultas administrativas** *(captura con manejo de error por falta de clave real; reemplazar por una respuesta real de Groq)*.
+7. **Asistente IA — pestaña de consultas administrativas**, con respuesta real de Groq (modelo `openai/gpt-oss-120b`) separando resultados reales y recomendaciones.
    ![Asistente IA - consultas](capturas/07_asistente_ia_consultas.jpg)
-8. **Asistente IA — pestaña de reposición inteligente** *(captura con manejo de error por falta de clave real; reemplazar por una respuesta real de Groq)*.
+8. **Asistente IA — pestaña de reposición inteligente**, con diagnóstico real generado por IA.
    ![Asistente IA - reposición inteligente](capturas/08_asistente_ia_reposicion.jpg)
 9. **Salida de `pytest -v`** — 26 pruebas aprobadas.
    ![pytest -v](capturas/09_pytest_v.jpg)

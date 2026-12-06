@@ -217,15 +217,15 @@ const body = [
   new Paragraph({ text: "", spacing: { after: 200 } }),
 
   h2("Uso de Groq mediante la API compatible con OpenAI"),
-  p("Esta entrega usa Groq (https://api.groq.com/openai/v1, modelo llama-3.3-70b-versatile) como proveedor de IA generativa principal. La integración usa el mismo SDK oficial openai, el mismo formato de llamada (client.chat.completions.create) y el mismo diseño de prompts que se usarían con OpenAI: el único cambio es el valor de OPENAI_BASE_URL. Esto permite ejecutar el prototipo sin costo, mantener el código 100 % reutilizable con OpenAI (o con Ollama local) cambiando solo variables de entorno, y conservar la misma calidad de ingeniería de prompts."),
+  p("Esta entrega usa Groq (https://api.groq.com/openai/v1, modelo openai/gpt-oss-120b) como proveedor de IA generativa principal. La integración usa el mismo SDK oficial openai, el mismo formato de llamada (client.chat.completions.create) y el mismo diseño de prompts que se usarían con OpenAI: el único cambio es el valor de OPENAI_BASE_URL. Esto permite ejecutar el prototipo sin costo, mantener el código 100 % reutilizable con OpenAI (o con Ollama local) cambiando solo variables de entorno, y conservar la misma calidad de ingeniería de prompts."),
   h2("Tabla comparativa orientativa: OpenAI vs. Groq"),
   makeTable(
-    ["Criterio", "OpenAI (gpt-4o-mini)", "Groq (llama-3.3-70b-versatile)"],
+    ["Criterio", "OpenAI (gpt-4o-mini)", "Groq (openai/gpt-oss-120b)"],
     [
       ["Costo para este prototipo", "De pago (requiere saldo/tarjeta)", "Gratuito (capa gratuita de desarrollo)"],
       ["Compatibilidad con el SDK openai", "Nativa", "Total, vía OPENAI_BASE_URL compatible"],
       ["Latencia típica percibida", "Estándar, variable", "Muy baja (motor LPU optimizado para velocidad)"],
-      ["Calidad para este caso de uso", "Alta", "Alta (modelo de 70B parámetros)"],
+      ["Calidad para este caso de uso", "Alta", "Alta (modelo abierto de 120B parámetros)"],
       ["Recomendado para", "Producción con presupuesto", "Prototipos académicos y demos"],
     ],
     colFull3,
@@ -303,15 +303,15 @@ const body = [
   p("Resumen: 26 passed (ver captura en la sección 10). La ejecución se repite automáticamente en cada push/pull_request mediante GitHub Actions.", { bold: true }),
 
   h1("10. Capturas de Pantalla y Evidencias"),
-  note("Capturas tomadas sobre la aplicación en ejecución, sin una clave de API real configurada. Antes de la sustentación final, reemplazar las capturas 7 y 8 (Asistente IA) por respuestas reales obtenidas con una API Key de Groq válida."),
+  note("Las capturas 7 y 8 (Asistente IA) muestran respuestas reales obtenidas con una API Key de Groq válida, usando el modelo openai/gpt-oss-120b."),
   ...imageParagraph("01_dashboard.jpg", CAP, "Figura 4. Dashboard administrativo."),
   ...imageParagraph("02_pedidos_carrito.jpg", CAP, "Figura 5. Gestión de Pedidos — carrito con productos."),
   ...imageParagraph("03_pedido_confirmado.jpg", CAP, "Figura 6. Gestión de Pedidos — pedido confirmado."),
   ...imageParagraph("04_caja.jpg", CAP, "Figura 7. Caja — arqueo en tiempo real."),
   ...imageParagraph("05_inventario_alertas.jpg", CAP, "Figura 8. Inventario — alertas activas."),
   ...imageParagraph("06_reporte_reposicion.jpg", CAP, "Figura 9. Inventario — reporte de reposición."),
-  ...imageParagraph("07_asistente_ia_consultas.jpg", CAP, "Figura 10. Asistente IA — consultas administrativas (manejo de error sin clave real)."),
-  ...imageParagraph("08_asistente_ia_reposicion.jpg", CAP, "Figura 11. Asistente IA — reposición inteligente (manejo de error sin clave real)."),
+  ...imageParagraph("07_asistente_ia_consultas.jpg", CAP, "Figura 10. Asistente IA — consultas administrativas, con respuesta real de Groq (modelo openai/gpt-oss-120b) separando resultados reales y recomendaciones."),
+  ...imageParagraph("08_asistente_ia_reposicion.jpg", CAP, "Figura 11. Asistente IA — reposición inteligente, con diagnóstico real generado por IA."),
   ...imageParagraph("09_pytest_v.jpg", CAP, "Figura 12. Salida de pytest -v — 26 pruebas aprobadas."),
   note("Pendiente de incorporar antes de la entrega final: captura de GitHub Actions (workflow en verde) y del servicio desplegado en Render."),
 

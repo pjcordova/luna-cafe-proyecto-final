@@ -41,7 +41,7 @@
 
 ## Diapositiva 7: Decisión de Proveedor de IA — Groq vs. OpenAI
 - Mismo SDK oficial `openai`, mismo formato `chat.completions`, mismo diseño de prompt: el único cambio es `OPENAI_BASE_URL`.
-- **Groq (`llama-3.3-70b-versatile`):** gratuito para este prototipo académico, latencia muy baja, 100 % compatible con el SDK de OpenAI.
+- **Groq (`openai/gpt-oss-120b`):** gratuito para este prototipo académico, latencia muy baja, 100 % compatible con el SDK de OpenAI.
 - **OpenAI (`gpt-4o-mini`):** alternativa de producción, requiere tarjeta/saldo, misma integración sin cambios de código.
 - Manejo explícito de error de límite de uso (*rate limit*) sin interrumpir los módulos operativos.
 
