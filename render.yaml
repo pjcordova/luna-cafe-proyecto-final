@@ -5,7 +5,7 @@ services:
   - type: web
     name: luna-cafe
     runtime: docker
-    repo: https://github.com/TU_USUARIO/TU_REPOSITORIO
+    repo: https://github.com/pjcordova/luna-cafe-proyecto-final
     dockerfilePath: ./Dockerfile
     dockerContext: .
     plan: free
