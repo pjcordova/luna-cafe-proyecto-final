@@ -313,7 +313,8 @@ const body = [
   ...imageParagraph("07_asistente_ia_consultas.jpg", CAP, "Figura 10. Asistente IA — consultas administrativas, con respuesta real de Groq (modelo openai/gpt-oss-120b) separando resultados reales y recomendaciones."),
   ...imageParagraph("08_asistente_ia_reposicion.jpg", CAP, "Figura 11. Asistente IA — reposición inteligente, con diagnóstico real generado por IA."),
   ...imageParagraph("09_pytest_v.jpg", CAP, "Figura 12. Salida de pytest -v — 26 pruebas aprobadas."),
-  note("Pendiente de incorporar antes de la entrega final: captura de GitHub Actions (workflow en verde) y del servicio desplegado en Render."),
+  ...imageParagraph("10_github_actions_ci.jpg", CAP, "Figura 13. Pipeline de GitHub Actions — pytest, build de Docker, publicación en GHCR y disparo del despliegue en Render, en verde."),
+  ...imageParagraph("11_render_desplegado.jpg", CAP, "Figura 14. Servicio desplegado en Render — estado Live y despliegue automático tras cada push a main."),
 
   h1("11. Análisis del Impacto"),
   note("Los valores de esta sección son estimaciones/simulaciones con fines ilustrativos para el prototipo académico, no datos de un negocio real."),
@@ -345,7 +346,7 @@ const body = [
       ["Detectar automáticamente quiebres de stock", "Alerta activa/resuelta de forma inmediata", "Cumplido. Validado por pruebas de automation."],
       ["Generar el reporte de reposición manual y programado", "Reporte bajo demanda + generación diaria automática", "Cumplido. UI verificada + 8 pruebas de daily_report."],
       ["Responder con IA basada solo en datos reales, con manejo de errores", "100 % desde contexto real; manejo de clave y rate limit", "Cumplido. Validado por 5 pruebas de ai_assistant."],
-      ["Garantizar calidad, reproducibilidad y despliegue continuo", "Pruebas en CI + imagen en GHCR + deploy en Render", "Cumplido en código/pipeline; despliegue en vivo pendiente del primer push."],
+      ["Garantizar calidad, reproducibilidad y despliegue continuo", "Pruebas en CI + imagen en GHCR + deploy en Render", "Cumplido. Pipeline en verde; despliegue automático verificado en vivo en Render."],
     ],
     colFull3,
   ),

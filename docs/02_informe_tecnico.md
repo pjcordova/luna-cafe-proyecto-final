@@ -225,8 +225,10 @@ Ejecución real mediante `pytest -v` sobre bases de datos SQLite temporales aisl
    ![Asistente IA - reposición inteligente](capturas/08_asistente_ia_reposicion.jpg)
 9. **Salida de `pytest -v`** — 26 pruebas aprobadas.
    ![pytest -v](capturas/09_pytest_v.jpg)
-
-Pendiente de incorporar antes de la entrega final: captura de **GitHub Actions** (workflow `Luna Café CI` en verde) y captura del **servicio desplegado en Render** — ambas requieren el repositorio ya publicado en GitHub y el servicio ya desplegado (ver "Pasos manuales pendientes").
+10. **Pipeline de GitHub Actions** — `pytest`, build de Docker, publicación en GHCR y disparo del despliegue en Render, en verde.
+    ![GitHub Actions CI](capturas/10_github_actions_ci.jpg)
+11. **Servicio desplegado en Render** — estado *Live* y despliegue automático tras cada `push` a `main`.
+    ![Render desplegado](capturas/11_render_desplegado.jpg)
 
 ---
 
@@ -262,7 +264,7 @@ Pendiente de incorporar antes de la entrega final: captura de **GitHub Actions**
 | Detectar automáticamente quiebres de stock | Alerta activa/resuelta de forma inmediata tras cada venta o ajuste | **Cumplido.** Validado por `test_alerts_generated_and_resolved_automatically`. |
 | Generar el reporte de reposición de forma manual y programada | Reporte bajo demanda en la UI + generación diaria automática vía GitHub Actions | **Cumplido.** UI verificada manualmente (captura 6); automatización verificada por `tests/test_daily_report.py` (8 pruebas). |
 | Responder con IA basada solo en datos reales, con manejo de errores | 100 % de respuestas desde contexto JSON real; manejo de clave faltante y de rate limit | **Cumplido.** Validado por `tests/test_ai_assistant.py` (5 pruebas) y evidenciado en capturas 7–8. |
-| Garantizar calidad, reproducibilidad y despliegue continuo | Pruebas aprobadas en CI + imagen en GHCR + despliegue en Render tras push a main | **Cumplido en código y pipeline.** 26/26 pruebas aprobadas (captura 9); publicación en GHCR y despliegue en Render pendientes de verificación en vivo tras el primer push al repositorio (ver "Pasos manuales pendientes"). |
+| Garantizar calidad, reproducibilidad y despliegue continuo | Pruebas aprobadas en CI + imagen en GHCR + despliegue en Render tras push a main | **Cumplido.** 26/26 pruebas aprobadas (captura 9); pipeline de GitHub Actions en verde con publicación en GHCR (captura 10) y despliegue automático verificado en vivo en Render (captura 11). |
 
 ---
 
