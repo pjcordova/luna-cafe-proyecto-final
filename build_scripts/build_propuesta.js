@@ -39,12 +39,12 @@ const cover = [
   new Paragraph({ text: "", spacing: { after: 800 } }),
   new Paragraph({
     alignment: AlignmentType.CENTER,
-    children: [new TextRun({ text: "[UNIVERSIDAD]", bold: true, size: 32, color: NAVY })],
+    children: [new TextRun({ text: "Universidad Tecnológica del Perú (UTP)", bold: true, size: 32, color: NAVY })],
     spacing: { after: 100 },
   }),
   new Paragraph({
     alignment: AlignmentType.CENTER,
-    children: [new TextRun({ text: "[CURSO]", size: 24, color: INK })],
+    children: [new TextRun({ text: "Herramientas de Desarrollo Profesional TIC", size: 24, color: INK })],
     spacing: { after: 600 },
   }),
   new Paragraph({
@@ -65,10 +65,10 @@ const cover = [
     })],
     spacing: { after: 700 },
   }),
-  coverLine("Docente", "[DOCENTE]"),
-  coverLine("Grupo", "[GRUPO]"),
-  coverLine("Integrantes", "[INTEGRANTES]"),
-  coverLine("Fecha", "[FECHA]"),
+  coverLine("Docente", "Javier Alonso Rengifo Gonzales"),
+  coverLine("Grupo", "2"),
+  coverLine("Integrantes", "Aaron Antonio Gavancho Chipana (U22202210), Piero Jose Cordova Cerna (U21317697), Miguel Angel Alanya Tineo (U23256981), Andrei Kendrick Yair Bernaola Sandoval (U20302959)"),
+  coverLine("Fecha", "06 de diciembre de 2026"),
   new Paragraph({ children: [new PageBreak()] }),
 ];
 

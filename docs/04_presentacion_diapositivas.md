@@ -8,7 +8,7 @@
 ## Diapositiva 1: Portada
 - **Título:** Luna Café — Gestión Comercial, Inventario Automatizado e IA
 - **Subtítulo:** Proyecto Final — Herramientas de Desarrollo Profesional TIC
-- **Universidad / Curso / Docente / Grupo / Fecha:** `[UNIVERSIDAD]` · `[CURSO]` · `[DOCENTE]` · `[GRUPO]` · `[FECHA]`
+- **Universidad / Curso / Docente / Grupo / Fecha:** `Universidad Tecnológica del Perú (UTP)` · `Herramientas de Desarrollo Profesional TIC` · `Javier Alonso Rengifo Gonzales` · `2` · `06 de diciembre de 2026`
 
 ## Diapositiva 2: Planteamiento del Problema
 - Cafetería con gestión manual de pedidos, inventario y ventas.
@@ -58,13 +58,13 @@
 
 ## Diapositiva 10: Demostración en Vivo y Resultados
 - Resumen de pruebas aprobadas (26/26) y capturas del Dashboard / Pedidos / Caja / Inventario / Asistente IA.
-- Demostración en vivo: `[ENLACE_DEMO]`.
+- Demostración en vivo: `https://luna-cafe-proyecto-final.onrender.com`.
 
 ## Diapositiva 11: Equipo de Trabajo
-- `[INTEGRANTE_1]` — rol / módulos a cargo
-- `[INTEGRANTE_2]` — rol / módulos a cargo
-- `[INTEGRANTE_3]` — rol / módulos a cargo
-- `[INTEGRANTE_4]` — rol / módulos a cargo
+- `Aaron Antonio Gavancho Chipana` — rol / módulos a cargo
+- `Piero Jose Cordova Cerna` — rol / módulos a cargo
+- `Miguel Angel Alanya Tineo` — rol / módulos a cargo
+- `Andrei Kendrick Yair Bernaola Sandoval` — rol / módulos a cargo
 
 ## Diapositiva 12: Conclusiones y Trabajo Futuro
 - Integración efectiva de operación, automatización RPA, IA y DevOps en una solución mantenible y desplegada en la nube.

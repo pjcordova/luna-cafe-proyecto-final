@@ -1,6 +1,6 @@
 # Informe Técnico Final — Proyecto Luna Café
 
-**Repositorio:** [ENLACE_REPOSITORIO] · **Demo en vivo (Render):** [ENLACE_DEMO]
+**Repositorio:** https://github.com/pjcordova/luna-cafe-proyecto-final · **Demo en vivo (Render):** https://luna-cafe-proyecto-final.onrender.com
 
 ## 1. Introducción y Planteamiento del Problema
 **Luna Café** es una cafetería ficticia enfocada en bebidas de especialidad y repostería artesanal. En su operación diaria enfrentaba procesos manuales para el registro de pedidos, la actualización de existencias, el arqueo de caja y el análisis de ventas. Esto generaba:

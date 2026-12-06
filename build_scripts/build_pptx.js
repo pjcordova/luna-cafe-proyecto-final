@@ -111,8 +111,8 @@ function bulletList(slide, items, opts) {
     color: PARCHMENT, align: "center", margin: 0, isTextBox: true,
   });
   const meta = [
-    ["Universidad", "[UNIVERSIDAD]"], ["Curso", "[CURSO]"], ["Docente", "[DOCENTE]"],
-    ["Grupo", "[GRUPO]"], ["Fecha", "[FECHA]"],
+    ["Universidad", "Universidad Tecnológica del Perú (UTP)"], ["Curso", "Herramientas de Desarrollo Profesional TIC"], ["Docente", "Javier Alonso Rengifo Gonzales"],
+    ["Grupo", "2"], ["Fecha", "06 de diciembre de 2026"],
   ];
   s.addText(meta.map(([k, v], i) => ({
     text: `${k}: `, options: { bold: true, color: GOLD, breakLine: false, fontFace: BODY_FONT, fontSize: 13 },
@@ -386,7 +386,7 @@ function bulletList(slide, items, opts) {
       fontSize: 11, bold: true, color: INK, margin: 0, isTextBox: true,
     });
   });
-  s.addText("Demo en vivo: [ENLACE_DEMO]", {
+  s.addText("Demo en vivo: https://luna-cafe-proyecto-final.onrender.com", {
     x: 0.4, y: 6.75, w: SW - 0.8, h: 0.4, align: "center", italic: true, fontFace: BODY_FONT,
     fontSize: 14, color: GOLD, bold: true, margin: 0, isTextBox: true,
   });
@@ -402,10 +402,10 @@ function bulletList(slide, items, opts) {
   s.background = { color: PARCHMENT };
   titleBar(s, "Equipo de Trabajo");
   const members = [
-    ["[INTEGRANTE_1]", "Arquitectura, objetivos y presentación"],
-    ["[INTEGRANTE_2]", "Solución, pedidos/caja y arquitectura técnica"],
-    ["[INTEGRANTE_3]", "IA (Groq/OpenAI), Docker, CI/CD y Render"],
-    ["[INTEGRANTE_4]", "RPA, demo, resultados y conclusiones"],
+    ["Aaron Antonio Gavancho Chipana", "Arquitectura, objetivos y presentación"],
+    ["Piero Jose Cordova Cerna", "Solución, pedidos/caja y arquitectura técnica"],
+    ["Miguel Angel Alanya Tineo", "IA (Groq/OpenAI), Docker, CI/CD y Render"],
+    ["Andrei Kendrick Yair Bernaola Sandoval", "RPA, demo, resultados y conclusiones"],
   ];
   const cardW = 2.8, cardH = 3.6, gap = 0.35;
   const totalW = members.length * cardW + (members.length - 1) * gap;

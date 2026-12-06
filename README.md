@@ -2,7 +2,7 @@
 
 Prototipo funcional desarrollado para la gestión integral de una cafetería moderna (**Luna Café**), integrando **Python**, **Streamlit**, **SQLite**, **SDK de OpenAI (con Groq como proveedor de IA gratuito)**, **Pytest**, **Docker / Docker Compose**, **GitHub Actions** y **despliegue continuo en Render**.
 
-🔗 **Demo en vivo:** [ENLACE_DEMO]
+🔗 **Demo en vivo:** https://luna-cafe-proyecto-final.onrender.com
 
 ---
 
@@ -180,7 +180,7 @@ La aplicación se despliega en [Render](https://render.com) usando el `Dockerfil
    - `OPENAI_BASE_URL` = `https://api.groq.com/openai/v1`
    - (Alternativa: usar una clave y modelo de OpenAI oficial, dejando `OPENAI_BASE_URL` vacío).
 4. Render construye la imagen con el `Dockerfile`, expone el servicio en `$PORT` y verifica el *health check* en `/_stcore/health`.
-5. Una vez desplegado, copiar la URL pública del servicio en el placeholder `[ENLACE_DEMO]` de este README y del informe técnico.
+5. Una vez desplegado, copiar la URL pública del servicio en el placeholder `https://luna-cafe-proyecto-final.onrender.com` de este README y del informe técnico.
 6. Para habilitar el despliegue automático desde GitHub Actions: en el servicio de Render ir a **Settings > Deploy Hook**, copiar la URL generada y guardarla como secret `RENDER_DEPLOY_HOOK_URL` en **GitHub > Settings > Secrets and variables > Actions** del repositorio.
 
 > ⚠️ El plan gratuito de Render usa almacenamiento efímero: la base de datos SQLite vuelve a los datos semilla en cada despliegue o reinicio del servicio (comportamiento esperado para este prototipo académico).

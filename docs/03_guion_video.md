@@ -2,7 +2,7 @@
 
 **Duración objetivo:** 4:45 – 5:00 minutos
 **Formato:** Grabación de pantalla con narración en vivo, sustentada por los 4 integrantes del grupo.
-**Reparto:** Integrante 1, Integrante 2, Integrante 3 e Integrante 4 (reemplazar por los nombres reales del grupo `[GRUPO]` / `[INTEGRANTES]`). Cada uno narra una sección distinta para asegurar participación equitativa.
+**Reparto:** Integrante 1, Integrante 2, Integrante 3 e Integrante 4 (reemplazar por los nombres reales del grupo `2` / `Aaron Antonio Gavancho Chipana (U22202210), Piero Jose Cordova Cerna (U21317697), Miguel Angel Alanya Tineo (U23256981), Andrei Kendrick Yair Bernaola Sandoval (U20302959)`). Cada uno narra una sección distinta para asegurar participación equitativa.
 
 ---
 
@@ -55,7 +55,7 @@
 
 ## Escena 7: Cierre (4:40 – 5:00)
 - **Narrador:** Integrante 4
-- **Pantalla:** Diapositiva final con el demo en vivo: `[ENLACE_DEMO]`.
+- **Pantalla:** Diapositiva final con el demo en vivo: `https://luna-cafe-proyecto-final.onrender.com`.
 - **Narración:**
   > "Luna Café demuestra cómo Python, inteligencia artificial, automatización RPA y una cultura de integración y despliegue continuo pueden resolver problemas reales de un negocio pequeño. Pueden probar la demo en vivo en el enlace que compartimos. Muchas gracias."
 
